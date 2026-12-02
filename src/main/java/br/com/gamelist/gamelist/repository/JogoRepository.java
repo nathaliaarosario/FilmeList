@@ -6,7 +6,7 @@ import br.com.gamelist.gamelist.model.Jogo;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-// COMENTE AQUI 
+//
 public interface JogoRepository extends JpaRepository<Jogo, Long> {
 
 }

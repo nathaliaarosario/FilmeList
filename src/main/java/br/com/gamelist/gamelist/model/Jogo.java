@@ -1,57 +1,41 @@
 package br.com.gamelist.gamelist.model;
 
-// COMENTE AQUI 
-
+//Estamos importando alguns atributos como Entity, GeneratedValue, GenerationType, Id
 import jakarta.persistence.Entity;
-
 import jakarta.persistence.GeneratedValue;
-
 import jakarta.persistence.GenerationType;
-
 import jakarta.persistence.Id;
 
-// COMENTE AQUI 
-
+// @Entity: mostra para o jpa que essa é uma classe que se relaciona com o banco de dados
 @Entity
-
 public class Jogo {
 
-    // COMENTE AQUI
-
+    //Mostra para o spring que é um id
     @Id
-
+    //@GeneratedValue: gera o id automaticamente
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-
     private Long id;
-
     private String titulo;
 
     // Plataforma em que o jogo pode ser executado.
-
     private String plataforma;
 
     // Categoria ou estilo do jogo.
-
     private String genero;
 
     // Ano de lançamento do jogo.
-
     private Integer anoLancamento;
 
     // Nota atribuída ao jogo.
-
     private Double nota;
 
     // Situação do jogo na biblioteca do usuário.
-
     private String status;
 
     // Endereço da imagem de capa do jogo.
-
     private String imagemUrl;
 
     // Retorna o identificador do jogo.
-
     public Long getId() {
 
         return id;
@@ -59,7 +43,6 @@ public class Jogo {
     }
 
     // Define o identificador do jogo.
-
     public void setId(Long id) {
 
         this.id = id;
@@ -67,7 +50,6 @@ public class Jogo {
     }
 
     // Retorna o título do jogo.
-
     public String getTitulo() {
 
         return titulo;
@@ -75,7 +57,6 @@ public class Jogo {
     }
 
     // Define o título do jogo.
-
     public void setTitulo(String titulo) {
 
         this.titulo = titulo;
@@ -83,7 +64,6 @@ public class Jogo {
     }
 
     // Retorna a plataforma do jogo.
-
     public String getPlataforma() {
 
         return plataforma;
@@ -91,7 +71,6 @@ public class Jogo {
     }
 
     // Define a plataforma do jogo.
-
     public void setPlataforma(String plataforma) {
 
         this.plataforma = plataforma;
@@ -99,7 +78,6 @@ public class Jogo {
     }
 
     // Retorna o gênero do jogo.
-
     public String getGenero() {
 
         return genero;
@@ -107,7 +85,6 @@ public class Jogo {
     }
 
     // Define o gênero do jogo.
-
     public void setGenero(String genero) {
 
         this.genero = genero;
@@ -115,7 +92,6 @@ public class Jogo {
     }
 
     // Retorna o ano de lançamento.
-
     public Integer getAnoLancamento() {
 
         return anoLancamento;
@@ -123,7 +99,6 @@ public class Jogo {
     }
 
     // Define o ano de lançamento.
-
     public void setAnoLancamento(Integer anoLancamento) {
 
         this.anoLancamento = anoLancamento;
@@ -131,7 +106,6 @@ public class Jogo {
     }
 
     // Retorna a nota do jogo.
-
     public Double getNota() {
 
         return nota;
@@ -139,7 +113,6 @@ public class Jogo {
     }
 
     // Define a nota do jogo.
-
     public void setNota(Double nota) {
 
         this.nota = nota;
@@ -147,7 +120,6 @@ public class Jogo {
     }
 
     // Retorna o status do jogo.
-
     public String getStatus() {
 
         return status;
@@ -155,7 +127,6 @@ public class Jogo {
     }
 
     // Define o status do jogo.
-
     public void setStatus(String status) {
 
         this.status = status;
@@ -163,7 +134,6 @@ public class Jogo {
     }
 
     // Retorna a URL da imagem de capa.
-
     public String getImagemUrl() {
 
         return imagemUrl;
@@ -171,7 +141,6 @@ public class Jogo {
     }
 
     // Define a URL da imagem de capa.
-
     public void setImagemUrl(String imagemUrl) {
 
         this.imagemUrl = imagemUrl;

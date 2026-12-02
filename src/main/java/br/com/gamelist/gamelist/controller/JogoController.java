@@ -2,6 +2,7 @@ package br.com.gamelist.gamelist.controller;
 
 // Importa a classe que representa os jogos. 
 import br.com.gamelist.gamelist.model.Jogo;
+
 // Importa o repositório responsável pelo acesso ao banco. 
 import br.com.gamelist.gamelist.repository.JogoRepository;
 
@@ -16,13 +17,13 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 // Importa a injeção de dependência. 
 import org.springframework.beans.factory.annotation.Autowired;
 
-// Mostra pro Spring que essa é uma classe contrutora
+// COMENTE AQUI 
 @Controller
-
 public class JogoController {
 
     // COMENTE AQUI
-    @Autowired private JogoRepository jogoRepository;
+    @Autowired
+    private JogoRepository jogoRepository;
 
     // COMENTE AQUI.
     @GetMapping("/")
@@ -61,7 +62,6 @@ public class JogoController {
 
     // COMENTE AQUI
     @PostMapping("/jogos/salvar")
-
     public String salvar(@ModelAttribute Jogo jogo) {
 
         // COMENTE AQUI
@@ -74,7 +74,6 @@ public class JogoController {
 
     // COMENTE AQUI
     @GetMapping("/jogos/editar/{id}")
-
     public String editar(@PathVariable Long id, Model model) {
 
         // COMENTE AQUI
@@ -90,7 +89,6 @@ public class JogoController {
 
     // COMENTE AQUI
     @GetMapping("/jogos/excluir/{id}")
-
     public String excluir(@PathVariable Long id) {
 
         // COMENTE AQUI
